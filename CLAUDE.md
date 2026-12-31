@@ -20,6 +20,7 @@ Marketing website for a UI/UX design agency (UIUX Designing Services). Static si
 - Run: `python3 -m http.server 8000` from the repo root, then open http://localhost:8000
 - Check JavaScript syntax: `node --check script.js`
 - There are no install, build, lint or test commands.
+- Netlify posts a deploy preview link on each pull request. Use it to check changes before merging.
 
 Use the server rather than opening files directly: the service page's logo links to `/`.
 
